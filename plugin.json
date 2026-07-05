@@ -1,0 +1,11 @@
+{
+  "name": "Random Game Picker",
+  "author": "Valentin",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["utility", "games"],
+    "description": "Pick a random game from your Steam library to play.",
+    "image": "https://raw.githubusercontent.com/SteamDeckHomebrew/decky-plugin-template/main/assets/image.png"
+  }
+}
